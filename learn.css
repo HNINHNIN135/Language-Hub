@@ -1,0 +1,154 @@
+body {
+  font-family: Arial, sans-serif;
+}
+.navbar-brand {
+  color: #0b6b91 !important;
+  font-family: Audiowide;
+}
+.btn-outline-success {
+  color: white;
+  background-color: #0b6b91;
+  border-color: #0b6b91;
+}
+
+.btn-outline-success:hover {
+  color: white;
+  background-color: #294b58;
+  border-color: #084c64;
+}
+.hero {
+  background-color: white;
+  color: black;
+  padding: 60px 20px;
+  text-align: center;
+}
+.hero h1 {
+  font-weight: bold;
+  font-family: DM Serif Text;
+}
+.hero a {
+  background-color: #294b58;
+}
+.card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.trainers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.tutorcard {
+  margin-top: 30px;
+  background: #e7f0f7;
+  border-radius: 10px;
+  width: 200px;
+  padding: 15px;
+  text-align: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, o.2);
+}
+.tutorcard img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.name {
+  font-weight: bold;
+  margin-top: 10px;
+}
+.location {
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+button {
+  background-color: #294b58;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background: #daeaf7;
+}
+btn btn-light btn-lg mt-3:hover {
+  background: #2a2a2b;
+}
+button:hover {
+  background: #2a2a2b;
+}
+btn btn-outline-success:hover {
+  background: #2a2a2b;
+}
+/* Footer*/
+.footer {
+  background-color: #294b58;
+  color: black;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-links div {
+  min-width: 200px;
+  flex: 1;
+}
+
+.footer-links h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 5px;
+}
+
+.footer a {
+  color: lightblue;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+.info-list {
+  list-style: none;
+  padding-left: 0;
+}
+/*.footer a:hover {
+  text-decoration: underline;
+}*/
+.me-10 {
+  margin-right: 10px;
+}
